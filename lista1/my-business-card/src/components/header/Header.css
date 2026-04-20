@@ -1,0 +1,42 @@
+.profile-pic {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid darkcyan;
+}
+
+.header {
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 24px;
+  border: 2px solid #2e4b65;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: darkcyan;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.employment {
+  display: flex;
+  flex-direction: column;
+}
+
+.position {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.employer {
+  font-size: 0.9rem;
+  font-weight: 500;
+}

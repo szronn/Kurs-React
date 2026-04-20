@@ -1,0 +1,17 @@
+.skill {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color:darkcyan;
+    color:cyan; 
+    font-size: 0.875rem;
+    border-radius: 999px;
+    border: 1px solid #c7d2fe;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}

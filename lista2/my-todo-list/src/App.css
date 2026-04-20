@@ -1,0 +1,165 @@
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: sans-serif;
+  background-color:lightslategray;
+  color: darkslategrey;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  padding: 10px;
+  background-color: rgb(77, 87, 98);
+}
+
+.text-form { 
+  width:500px;
+  display:grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5em;
+  background-color: darkslategray;
+  color: rgb(135, 154, 173);
+  padding: 0.25em;
+  border-radius: 5px;
+}
+
+.input-box {
+  padding: 0.25em;
+  display: flex;
+  gap: 10px;
+  flex-direction: row;
+}
+
+.form-label {
+  font-weight: bold;
+}
+
+.form-input {
+  border-radius: 5px;
+  border-color: rgba(119, 136, 153, 0.084);
+  padding: 0.25em;
+  background-color: rgba(119, 136, 153, 0.262);
+  color:lightslategray;
+}
+
+.form-buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap:5px;
+}
+
+.form-button {
+  border-radius: 5px;
+  border-color: rgba(119, 136, 153, 0.084);
+  color: lightslategray;
+  background-color: rgba(119, 136, 153, 0.262);
+}
+
+.filter {
+  width:500px;
+  display:flex;
+  background-color: darkslategray;
+  padding: 0.3em;
+  border-radius: 5px;
+  align-content: center;
+  justify-content: center;
+}
+
+.filter-btn {
+  border-radius: 5px;
+  border-color: rgba(119, 136, 153, 0.084);
+  color: lightslategray;
+  background-color: rgba(119, 136, 153, 0.262);
+}
+
+.filter-off {
+  border-radius: 5px;
+  border-color: rgba(119, 136, 153, 0.084);
+  color: lightslategray;
+  background-color: rgba(119, 136, 153, 0.262);
+}
+
+.filter-on {
+  border-radius: 5px;
+  border-color: rgba(119, 136, 153, 0.084);
+  color: lightslategray;
+  background-color: rgba(80, 92, 105, 0.262);
+}
+
+.filter-text {
+  font-weight: bold;
+}
+
+.todo-list {
+  width:500px;
+  padding: 0.5em;
+  background-color: rgb(92, 105, 118);
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 0.25em;
+  justify-content: center;
+  align-items: left;
+}
+
+.todo-item {
+  width: 490px;
+  padding: 0.25em;
+  border-radius: 5px;
+  background-color: darkslategray;
+  color: rgb(135, 154, 173);
+  gap: 0.5em;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.crossed-task {
+  text-decoration: line-through;
+  text-decoration-color: rgb(87, 145, 145);
+  text-decoration-style:solid;
+  text-decoration-thickness: 3px;
+}
+
+.todo-buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap:5px;
+}
+
+.done-button {
+  border-radius: 5px;
+  border-color: #6ce4801f;
+  color: #6ce480;
+  background-color: #6ce48075;
+}
+
+.delete-button {
+  border-radius: 5px;
+  border-color: #f2353553;
+  color: #f23535d7;
+  background-color: #f23535a3;
+}
+
+
